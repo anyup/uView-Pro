@@ -1,9 +1,23 @@
-## 0.6.24（2026-11-06）
+## 0.6.24 (2026-11-06)
+### ⚠️ BREAKING CHANGES | 破坏性变更
+
+- **theme:** `themes` 列表现在只包含你显式声明的主题，内置主题不再自动追加到列表首位。升级后如果依赖「官方蓝始终存在」的行为（例如切回官方蓝的按钮、按索引取主题），需显式声明一项 `{ name: BASE_THEME_NAME, color: {} }`，否则主题数量会比旧版本少一项。
+- **theme:** 暗黑模式下 `css` 与 `darkCss` 改为按 key 合并。旧版本只要 `darkCss` 非空就会整体忽略 `css`，导致 `css` 里的变量在暗黑下全部失效；如果此前恰好依赖这种「暗黑下屏蔽 css 变量」的效果，需要把要屏蔽的变量写进 `darkCss` 并置为空字符串。其余场景无需改动，升级后自定义变量在暗黑下反而更完整。
 
 ### ✨ Features | 新功能
 
-- **theme:** 重构主题系统配置解析，新增基线主题名与配置归一化能力 ([f5b9c9a](https://github.com/anyup/uView-Pro/commit/f5b9c9a935c016d4313dbeb0ce86b89be21d3657))
-- **theme:** 新增自定义CSS变量支持及主题演示页面 ([121c27b](https://github.com/anyup/uView-Pro/commit/121c27bd004d48b5aa28dd73d9b0b3ad190f54c3))
+- **theme:** 主题对象新增 `css` / `darkCss`，可声明任意自定义 CSS 变量（品牌渐变、圆角、高度等），随主题与暗黑模式自动注入，页面通过 `var()` 或 `useTheme().cssVars` 读取
+- **theme:** 新增顶层共享 `css` / `darkCss`，一次声明即可广播到全部主题，主题自身的同名 key 优先
+- **theme:** 支持扁平单主题写法，颜色令牌与 `css` / `darkCss` / `darkColor` / `name` / `label` / `description` 写在同一个对象里
+- **theme:** 无条件注入基线变量 `--u-background` / `--u-surface` / `--u-text`（亮色、暗黑各一套），任何主题都能直接使用
+- **theme:** 新增 `BASE_THEME_NAME` 常量与 `SingleTheme` 类型，初始化入口统一由 `resolveThemeOption` 归一化三种主题配置形态
+
+### 🐛 Bug Fixes | Bug 修复
+
+- **theme:** 修复暗黑模式下 `darkCss` 非空时整体忽略 `css`，导致自定义变量在暗黑下丢失的问题
+- **theme:** 修复默认主题名指向不存在的主题时 `config.defaultTheme` 留下脏值的问题
+- **theme:** 修复主题 `label` 显式传空字符串时被基线 `label` 覆盖的问题
+- **theme:** 修复 `install` 中调试模式配置晚于主题初始化，初始化阶段的告警无法按配置输出的问题
 
 ### 👥 Contributors
 

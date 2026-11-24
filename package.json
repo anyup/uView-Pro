@@ -74,7 +74,9 @@
         "format": "prettier --write . --ignore-path .prettierignore",
         "test:npm": "node scripts/test-npm-package.js",
         "test:npm:cleanup": "node scripts/test-npm-cleanup.js",
-        "sync": "node scripts/sync-to-node.js",
+        "sync": "node scripts/sync-split.mjs",
+        "sync:dry": "node scripts/sync-split.mjs --dry-run",
+        "sync:node": "node scripts/sync-to-node.js",
         "sync:watch": "node scripts/sync-to-node.js --watch",
         "sync:build": "node scripts/sync-to-node.js --build"
     },

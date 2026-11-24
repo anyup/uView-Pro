@@ -29,7 +29,10 @@ docs/
 .agents/
 skills-lock.json
 
+articles/
 uView-Pro-Doc/
+sync-split.mjs
+sync-split.config.json
 
 ## 放行 uview-pro plugins 编译产物（需要提交到 git 供 CI publish）
 !src/uni_modules/uview-pro/plugins/root/dist/
