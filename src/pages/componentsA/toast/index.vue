@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Toast 提示框" desc="用于显示轻提示信息，支持多种主题、位置和自动跳转。" :apis="'toast'">
+    <demo-page title="Toast 提示框" desc="用于显示轻提示信息，支持多种主题、位置和自动跳转。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

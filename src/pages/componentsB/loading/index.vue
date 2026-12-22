@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Loading 加载" desc="用于显示加载动画，支持圆圈和花朵两种模式。" :apis="'loading'">
+    <demo-page title="Loading 加载" desc="用于显示加载动画，支持圆圈和花朵两种模式。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

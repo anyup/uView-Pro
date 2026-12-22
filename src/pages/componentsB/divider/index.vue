@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Divider 分割线" desc="用于分割不同内容区域，支持自定义颜色、宽度、边距等样式。" :apis="'divider'">
+    <demo-page title="Divider 分割线" desc="用于分割不同内容区域，支持自定义颜色、宽度、边距等样式。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

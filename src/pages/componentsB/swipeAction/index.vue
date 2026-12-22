@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="SwipeAction 滑动操作"
-        desc="用于滑动展示隐藏的操作按钮，支持自定义宽度和操作。"
-        :apis="'swipeAction'"
-    >
+    <demo-page title="SwipeAction 滑动操作" desc="用于滑动展示隐藏的操作按钮，支持自定义宽度和操作。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

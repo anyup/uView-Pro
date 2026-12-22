@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="DeepClone 深拷贝" desc="用于实现对象和数组的深度克隆，完全独立于原对象。" :apis="'deepClone'">
+    <demo-page title="DeepClone 深拷贝" desc="用于实现对象和数组的深度克隆，完全独立于原对象。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

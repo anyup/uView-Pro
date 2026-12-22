@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="CountTo 数字滚动" desc="以动画形式展示数字从起始值滚动到目标值的过程。" :apis="'countTo'">
+    <demo-page title="CountTo 数字滚动" desc="以动画形式展示数字从起始值滚动到目标值的过程。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

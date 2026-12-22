@@ -2,7 +2,6 @@
     <demo-page
         title="Image 图片"
         desc="此组件为 uni-app 的`image`组件的加强版，在继承了原有功能外，还支持淡入动画、加载中、加载失败提示、圆角值和形状等。"
-        :apis="'image'"
     >
         <view class="u-demo">
             <view class="u-demo-wrap">

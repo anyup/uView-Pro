@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="AlertTips 警告提示" desc="用于页面中向用户展示重要信息提示。" :apis="'alertTips'">
+    <demo-page title="AlertTips 警告提示" desc="用于页面中向用户展示重要信息提示。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Popup 弹出框" desc="用于展示弹出框内容，可以从上下左右展开。" :apis="'popup'">
+    <demo-page title="Popup 弹出框" desc="用于展示弹出框内容，可以从上下左右展开。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

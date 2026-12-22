@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Trim 字符串裁剪" desc="用于移除字符串两端的空格、特定字符或多种空白字符。" :apis="'trim'">
+    <demo-page title="Trim 字符串裁剪" desc="用于移除字符串两端的空格、特定字符或多种空白字符。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

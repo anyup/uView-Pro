@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="TopTips 顶部提示" desc="用于页面顶部消息提示，支持多种主题和自定义时长。" :apis="'topTips'">
+    <demo-page title="TopTips 顶部提示" desc="用于页面顶部消息提示，支持多种主题和自定义时长。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

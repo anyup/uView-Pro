@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="NoticeBar 通知栏"
-        desc="用于展示通知消息，支持水平和竖直滚动、自定义颜色和速度。"
-        :apis="'noticeBar'"
-    >
+    <demo-page title="NoticeBar 通知栏" desc="用于展示通知消息，支持水平和竖直滚动、自定义颜色和速度。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

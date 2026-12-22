@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Textarea 多行文本"
-        desc="用于多行文本输入，支持字数统计、自动增高、禁用、只读等功能。"
-        :apis="'Textarea'"
-    >
+    <demo-page title="Textarea 多行文本" desc="用于多行文本输入，支持字数统计、自动增高、禁用、只读等功能。">
         <template #default>
             <view class="u-page">
                 <view class="u-demo-block">

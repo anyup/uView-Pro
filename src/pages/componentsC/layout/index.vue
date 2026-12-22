@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Layout 布局" desc="通过基础的 12 分栏，迅速简便地创建布局 " :apis="'layout'">
+    <demo-page title="Layout 布局" desc="通过基础的 12 分栏，迅速简便地创建布局 ">
         <view class="u-demo">
             <view class="u-demo-wrap">
                 <view class="u-demo-title">演示效果</view>

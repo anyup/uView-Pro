@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Tabbar 标签栏" desc="用于展示应用底部导航栏，支持自定义颜色、中间按钮和徽标。" :apis="'tabbar'">
+    <demo-page title="Tabbar 标签栏" desc="用于展示应用底部导航栏，支持自定义颜色、中间按钮和徽标。">
         <template #default>
             <view>
                 <view class="u-demo">

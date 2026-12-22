@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Loadmore 加载更多" desc="用于列表加载更多内容的提示组件。" :apis="'loadmore'">
+    <demo-page title="Loadmore 加载更多" desc="用于列表加载更多内容的提示组件。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

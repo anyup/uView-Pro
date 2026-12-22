@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Modal 弹窗"
-        desc="用于消息提示、操作确认等场景的模态弹窗，支持自定义内容和异步关闭。"
-        :apis="'modal'"
-    >
+    <demo-page title="Modal 弹窗" desc="用于消息提示、操作确认等场景的模态弹窗，支持自定义内容和异步关闭。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Pagination 分页" desc="用于展示分页控件，支持多种配置方式。" :apis="'pagination'">
+    <demo-page title="Pagination 分页" desc="用于展示分页控件，支持多种配置方式。">
         <template #default>
             <view class="u-demo pagination-demo">
                 <view class="u-config-wrap">

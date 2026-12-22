@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Select 选择器"
-        desc="用于单列、多列独立、多列联动等多种选择场景，支持灵活数据结构和交互。"
-        :apis="'select'"
-    >
+    <demo-page title="Select 选择器" desc="用于单列、多列独立、多列联动等多种选择场景，支持灵活数据结构和交互。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

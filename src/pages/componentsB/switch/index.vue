@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Switch 开关" desc="用于开关切换，支持自定义颜色、大小和异步操作。" :apis="'switch'">
+    <demo-page title="Switch 开关" desc="用于开关切换，支持自定义颜色、大小和异步操作。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Test 表单校验" desc="用于测试表单组件的综合使用，包括输入、选择、单选、复选等。" :apis="'test'">
+    <demo-page title="Test 表单校验" desc="用于测试表单组件的综合使用，包括输入、选择、单选、复选等。">
         <template #default>
             <u-form :model="form" ref="uForm">
                 <u-form-item label="姓名">

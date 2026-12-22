@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="CircleProgress 圆形进度条"
-        desc="圆形的进度条，用于展示进度，可自定义样式和颜色。"
-        :apis="'circleProgress'"
-    >
+    <demo-page title="CircleProgress 圆形进度条" desc="圆形的进度条，用于展示进度，可自定义样式和颜色。">
         <template #default>
             <view class="wrap">
                 <view class="item">

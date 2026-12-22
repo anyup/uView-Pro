@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Debounce 防抖"
-        desc="用于防止函数频繁执行，延迟函数执行直到调用停止后的指定时间。"
-        :apis="'debounce'"
-    >
+    <demo-page title="Debounce 防抖" desc="用于防止函数频繁执行，延迟函数执行直到调用停止后的指定时间。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

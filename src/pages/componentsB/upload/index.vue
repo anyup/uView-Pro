@@ -2,7 +2,6 @@
     <demo-page
         title="Upload 上传"
         desc="用于文件上传，支持图片、视频、文档等多种文件类型，支持多个文件、进度显示和自定义样式。"
-        :apis="'upload'"
     >
         <template #default>
             <view class="u-demo">

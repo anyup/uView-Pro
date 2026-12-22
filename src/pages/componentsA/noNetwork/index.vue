@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="NoNetwork 网络异常"
-        desc="用于网络断开、信号丢失等场景的友好提示，支持自定义图片和文案。"
-        :apis="'noNetwork'"
-    >
+    <demo-page title="NoNetwork 网络异常" desc="用于网络断开、信号丢失等场景的友好提示，支持自定义图片和文案。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

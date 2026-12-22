@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Skeleton 骨架屏" desc="用于加载占位显示，支持动画效果和自定义样式。" :apis="'skeleton'">
+    <demo-page title="Skeleton 骨架屏" desc="用于加载占位显示，支持动画效果和自定义样式。">
         <view class="u-page">
             <view class="u-demo-block">
                 <text class="u-demo-block__title">基础使用</text>

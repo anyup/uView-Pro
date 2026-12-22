@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Radio 单选框" desc="用于单项选择，支持自定义颜色、大小、禁用等功能。" :apis="'radio'">
+    <demo-page title="Radio 单选框" desc="用于单项选择，支持自定义颜色、大小、禁用等功能。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -2,7 +2,6 @@
     <demo-page
         title="useToast 示例"
         desc="Toast 函数式调用 hooks，基于事件机制实现。支持应用级和页面级调用，可自定义主题、图标、加载状态等。"
-        :apis="'useToast'"
     >
         <view class="u-page">
             <!-- 基础调用 -->

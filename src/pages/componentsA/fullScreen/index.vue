@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="FullScreen 压窗屏"
-        desc="用于APP端模态弹窗遮盖全屏，支持压窗效果，适合特殊场景。"
-        :apis="'fullScreen'"
-    >
+    <demo-page title="FullScreen 压窗屏" desc="用于APP端模态弹窗遮盖全屏，支持压窗效果，适合特殊场景。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

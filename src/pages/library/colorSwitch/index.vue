@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="ColorSwitch 色系切换"
-        desc="用于切换应用主题色，支持亮色和暗黑两种模式切换。"
-        :apis="'colorSwitch'"
-    >
+    <demo-page title="ColorSwitch 色系切换" desc="用于切换应用主题色，支持亮色和暗黑两种模式切换。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

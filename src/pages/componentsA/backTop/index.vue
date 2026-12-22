@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="BackTop 返回顶部" desc="用于快速返回页面顶部，支持自定义样式、位置和图标。" :apis="'backTop'">
+    <demo-page title="BackTop 返回顶部" desc="用于快速返回页面顶部，支持自定义样式、位置和图标。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

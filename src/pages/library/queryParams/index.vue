@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="QueryParams URL参数" desc="用于解析和操作URL查询参数，支持参数提取和拼接。" :apis="'queryParams'">
+    <demo-page title="QueryParams URL参数" desc="用于解析和操作URL查询参数，支持参数提取和拼接。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

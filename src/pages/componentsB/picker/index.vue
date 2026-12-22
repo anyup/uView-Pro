@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Picker 选择器" desc="用于展示选择器，支持单选、多选、日期、地区等多种模式。" :apis="'picker'">
+    <demo-page title="Picker 选择器" desc="用于展示选择器，支持单选、多选、日期、地区等多种模式。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

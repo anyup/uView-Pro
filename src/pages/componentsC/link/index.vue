@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Link 链接" desc="用于展示链接，支持不同样式和功能。" :apis="'link'">
+    <demo-page title="Link 链接" desc="用于展示链接，支持不同样式和功能。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

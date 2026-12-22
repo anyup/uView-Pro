@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Random 随机数" desc="用于生成指定范围内的随机数或随机小数。" :apis="'random'">
+    <demo-page title="Random 随机数" desc="用于生成指定范围内的随机数或随机小数。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

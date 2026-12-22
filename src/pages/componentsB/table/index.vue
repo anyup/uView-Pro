@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Table 表格" desc="用于展示表格数据，支持自定义对齐方式和边框颜色。" :apis="'table'">
+    <demo-page title="Table 表格" desc="用于展示表格数据，支持自定义对齐方式和边框颜色。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

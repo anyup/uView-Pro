@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Keyboard 虚拟键盘"
-        desc="用于数字、身份证、车牌号等多种输入场景，支持自定义键盘类型和交互。"
-        :apis="'keyboard'"
-    >
+    <demo-page title="Keyboard 虚拟键盘" desc="用于数字、身份证、车牌号等多种输入场景，支持自定义键盘类型和交互。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

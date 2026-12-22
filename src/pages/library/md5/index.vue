@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Md5 MD5加密" desc="用于对字符串进行MD5加密，生成不可逆的128位哈希值。" :apis="'md5'">
+    <demo-page title="Md5 MD5加密" desc="用于对字符串进行MD5加密，生成不可逆的128位哈希值。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

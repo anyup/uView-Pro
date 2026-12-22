@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="LoadingPopup 加载弹窗"
-        desc="用于显示加载弹窗，支持自定义文案、时长和方向。"
-        :apis="'loadingPopup'"
-    >
+    <demo-page title="LoadingPopup 加载弹窗" desc="用于显示加载弹窗，支持自定义文案、时长和方向。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

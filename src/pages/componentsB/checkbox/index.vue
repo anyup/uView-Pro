@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Checkbox 复选框" desc="用于选择一个或者多个选项。" :apis="'checkbox'">
+    <demo-page title="Checkbox 复选框" desc="用于选择一个或者多个选项。">
         <view class="u-demo">
             <view class="u-demo-wrap">
                 <view class="u-demo-title">演示效果</view>

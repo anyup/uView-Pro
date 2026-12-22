@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Slider 滑块" desc="用于数值范围选择，支持自定义步进、颜色、尺寸等参数。" :apis="'slider'">
+    <demo-page title="Slider 滑块" desc="用于数值范围选择，支持自定义步进、颜色、尺寸等参数。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="TimeFormat 时间格式化" desc="用于将时间戳格式化为指定格式的时间字符串。" :apis="'timeFormat'">
+    <demo-page title="TimeFormat 时间格式化" desc="用于将时间戳格式化为指定格式的时间字符串。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

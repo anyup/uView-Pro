@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="NumberBox 数字输入" desc="用于输入数字，可以通过按钮增减。" :apis="'numberBox'">
+    <demo-page title="NumberBox 数字输入" desc="用于输入数字，可以通过按钮增减。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

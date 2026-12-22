@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Line 线条" desc="用于展示线条，支持不同方向、样式和颜色设置。" :apis="'line'">
+    <demo-page title="Line 线条" desc="用于展示线条，支持不同方向、样式和颜色设置。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

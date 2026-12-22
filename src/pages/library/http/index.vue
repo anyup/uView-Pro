@@ -1,10 +1,5 @@
 <template>
-    <demo-page
-        ref="demoPageRef"
-        title="HTTP 请求"
-        desc="用于发送HTTP请求，支持GET、POST等多种方法和拦截器。"
-        :apis="'http'"
-    >
+    <demo-page ref="demoPageRef" title="HTTP 请求" desc="用于发送HTTP请求，支持GET、POST等多种方法和拦截器。">
         <template #default>
             <view class="u-demo">
                 <!-- HTTP 简介 -->

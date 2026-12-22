@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="ActionSheet 动作菜单" desc="从下方弹出的菜单列表，提供用户选择操作。" :apis="'actionSheet'">
+    <demo-page title="ActionSheet 动作菜单" desc="从下方弹出的菜单列表，提供用户选择操作。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

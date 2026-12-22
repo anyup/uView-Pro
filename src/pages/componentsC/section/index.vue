@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Section 分段" desc="用于分段显示内容，常用于对内容进行分组。" :apis="'section'">
+    <demo-page title="Section 分段" desc="用于分段显示内容，常用于对内容进行分组。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

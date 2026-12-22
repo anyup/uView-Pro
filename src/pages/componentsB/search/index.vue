@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Search 搜索" desc="用于搜索输入，支持不同形状、清除按钮和自定义样式。" :apis="'search'">
+    <demo-page title="Search 搜索" desc="用于搜索输入，支持不同形状、清除按钮和自定义样式。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

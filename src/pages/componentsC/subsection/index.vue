@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Subsection 分段选择器"
-        desc="用于在多个选项间进行选择，可切换按钮或分段样式。"
-        :apis="'subsection'"
-    >
+    <demo-page title="Subsection 分段选择器" desc="用于在多个选项间进行选择，可切换按钮或分段样式。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

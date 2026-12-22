@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Grid 栅格" desc="12列栅格系统，用于响应式布局。" :apis="'grid'">
+    <demo-page title="Grid 栅格" desc="12列栅格系统，用于响应式布局。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

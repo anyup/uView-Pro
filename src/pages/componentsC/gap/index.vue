@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Gap 间距" desc="用于创建固定的间距，可以是垂直或水平方向。" :apis="'gap'">
+    <demo-page title="Gap 间距" desc="用于创建固定的间距，可以是垂直或水平方向。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

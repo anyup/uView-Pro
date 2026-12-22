@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Tabs 标签页" desc="用于多内容区域切换展示，支持滚动、自定义颜色、字体加粗等。" :apis="'tabs'">
+    <demo-page title="Tabs 标签页" desc="用于多内容区域切换展示，支持滚动、自定义颜色、字体加粗等。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

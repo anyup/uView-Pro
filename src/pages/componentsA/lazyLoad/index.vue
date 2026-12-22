@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="LazyLoad 图片懒加载"
-        desc="用于长列表、图片流等场景的图片懒加载，提升页面性能和体验。"
-        :apis="'lazyLoad'"
-    >
+    <demo-page title="LazyLoad 图片懒加载" desc="用于长列表、图片流等场景的图片懒加载，提升页面性能和体验。">
         <template #default>
             <view class="wrap">
                 <view class="item-warp">

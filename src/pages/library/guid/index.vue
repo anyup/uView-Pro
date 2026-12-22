@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Guid 唯一值" desc="用于生成全局唯一标识符GUID，每次生成都不相同。" :apis="'guid'">
+    <demo-page title="Guid 唯一值" desc="用于生成全局唯一标识符GUID，每次生成都不相同。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

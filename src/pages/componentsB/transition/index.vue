@@ -2,7 +2,6 @@
     <demo-page
         title="Transition 过渡动画"
         desc="统一的过渡与进出场动效封装，支持多种预设、模式以及自定义时长/曲线/延迟。"
-        :apis="'transition'"
         experience-key="component-transition"
     >
         <view class="u-demo">

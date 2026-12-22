@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Progress 进度条" desc="用于展示进度，可配置颜色和尺寸。" :apis="'progress'">
+    <demo-page title="Progress 进度条" desc="用于展示进度，可配置颜色和尺寸。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

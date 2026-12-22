@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Route 路由" desc="用于页面路由导航，支持参数传递和页面返回。" :apis="'route'">
+    <demo-page title="Route 路由" desc="用于页面路由导航，支持参数传递和页面返回。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

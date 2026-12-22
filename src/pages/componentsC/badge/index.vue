@@ -2,7 +2,6 @@
     <demo-page
         title="Badge 徽标数"
         desc="该组件一般用于图标右上角显示未读的消息数量，提示用户点击，有圆点和圆包含文字两种形式。"
-        :apis="'badge'"
     >
         <view class="u-demo">
             <view class="u-demo-wrap">

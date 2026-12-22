@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Avatar 头像"
-        desc="用于展示用户头像、等级、性别等信息，支持多种形态和自定义内容。"
-        :apis="'avatar'"
-    >
+    <demo-page title="Avatar 头像" desc="用于展示用户头像、等级、性别等信息，支持多种形态和自定义内容。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

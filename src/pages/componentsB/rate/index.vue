@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Rate 评分" desc="用于评分展示和交互，支持自定义大小、颜色和图标。" :apis="'rate'">
+    <demo-page title="Rate 评分" desc="用于评分展示和交互，支持自定义大小、颜色和图标。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Steps 步骤条" desc="用于展示步骤流程，支持不同模式和方向设置。" :apis="'steps'">
+    <demo-page title="Steps 步骤条" desc="用于展示步骤流程，支持不同模式和方向设置。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="VerificationCode 验证码"
-        desc="用于发送和倒计时验证码，支持自定义时长和文案。"
-        :apis="'verificationCode'"
-    >
+    <demo-page title="VerificationCode 验证码" desc="用于发送和倒计时验证码，支持自定义时长和文案。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

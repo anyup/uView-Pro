@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Waterfall 瀑布流" desc="用于展示瀑布流布局，支持商品卡片展示和删除操作。" :apis="'waterfall'">
+    <demo-page title="Waterfall 瀑布流" desc="用于展示瀑布流布局，支持商品卡片展示和删除操作。">
         <template #default>
             <view class="wrap">
                 <u-waterfall v-model="flowList" ref="uWaterfallRef">

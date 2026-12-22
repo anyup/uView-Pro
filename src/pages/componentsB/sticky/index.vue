@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Sticky 吸顶" desc="用于吸顶功能，支持自定义吸顶高度和启用禁用。" :apis="'sticky'">
+    <demo-page title="Sticky 吸顶" desc="用于吸顶功能，支持自定义吸顶高度和启用禁用。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

@@ -106,7 +106,7 @@
                 :position="{ top: '500rpx', right: '200rpx' }"
                 :storage-key="GUIDE_TABS_KEY"
                 placement="bottom"
-                text="左右切换体验：\n演示：初步了解组件的各项能力\n互动反馈：组件沉浸式体验评价\nAPI文档：探索组件更多详细用法"
+                text="左右切换体验：\n演示：初步了解组件的各项能力\n互动反馈：组件沉浸式体验评价"
                 button-text="下一步"
                 @close="guideImmediate[1] = true"
             >
@@ -258,23 +258,7 @@
                     </view>
                 </u-transition>
             </view>
-            <!-- 3.API文档 -->
-            <view class="demo-page_api" v-show="currentTabName === TAB_NAMES.api">
-                <slot name="api">
-                    <view v-if="apiContent">
-                        <!-- #ifdef APP-HARMONY -->
-                        <zero-markdown-view
-                            :themeColor="$u.getColor('primary')"
-                            :markdown="apiContent"
-                        ></zero-markdown-view>
-                        <!-- #endif -->
-                    </view>
-                    <view v-else>
-                        <u-gap height="100"></u-gap>
-                        <u-empty mode="data" text="暂无文档"></u-empty>
-                    </view>
-                </slot>
-            </view>
+
             <!-- 互动反馈组件FAB -->
             <!-- #ifndef H5 -->
             <demo-guide-use
@@ -374,15 +358,14 @@ export default {
 
 <script setup lang="ts">
 import { $u, useTheme, useToast } from 'uview-pro';
-import { ref, computed, onMounted, onUnmounted, reactive, type PropType, watch } from 'vue';
-import { getMarkdown } from '@/api';
+import { ref, computed, onUnmounted, reactive, type PropType, watch } from 'vue';
 import type { TabbarItem, TabsItem, ThemeType } from '@/uni_modules/uview-pro/types/global';
 import { useI18n } from 'vue-i18n';
 import { useExperience } from '@/common/useExperience';
 import { useExperienceCenter } from '@/common/useExperienceCenter';
 import DemoGuide from '@/components/demo-guide/demo-guide.vue';
 import DemoGuideUse from '@/components/demo-guide-use/demo-guide-use.vue';
-import { GUIDE_TABS_KEY, GUIDE_FAB_KEY, GUIDE_TABBAR_KEY, isPlatform } from '@/common/constant';
+import { GUIDE_TABS_KEY, GUIDE_FAB_KEY, GUIDE_TABBAR_KEY } from '@/common/constant';
 import { useLang } from '../../common/useHooks';
 
 const { darkMode, getDarkMode, setDarkMode, setTheme, currentTheme, getAvailableThemes } = useTheme();
@@ -428,10 +411,7 @@ const props = defineProps({
         type: Array as PropType<SceneItem[]>,
         default: () => []
     },
-    apis: {
-        type: String as PropType<string>,
-        default: ''
-    },
+
     faqs: {
         type: Array as PropType<FaqItem[]>,
         default: () => []
@@ -559,10 +539,8 @@ const current = ref<number>(0);
 const slots = defineSlots();
 const TAB_NAMES = {
     base: '组件演示',
-    interaction: '互动反馈',
-    api: 'API文档'
+    interaction: '互动反馈'
 } as const;
-const apiContent = ref<String>('');
 const showOnboarding = ref(false);
 
 const enableExperience = computed(() => props.enableExperience);
@@ -571,7 +549,7 @@ const tabList = computed(() => {
     if (enableExperience.value) {
         result.push({ name: TAB_NAMES.interaction, hidden: false });
     }
-    result.push({ name: TAB_NAMES.api, hidden: props.apis && isPlatform('HarmonyOS') ? false : true });
+
     return result.filter(item => !item.hidden);
 });
 const tabIndex = ref(0);
@@ -600,7 +578,6 @@ watch(
     { immediate: true }
 );
 
-const apis = computed<string>(() => props.apis ?? '');
 const experienceKey = computed(() => props.experienceKey || props.title || 'default');
 const { logs: experienceLogs, recordAction } = useExperience(experienceKey.value);
 const { lastGain } = useExperienceCenter();
@@ -888,15 +865,6 @@ function sharePage() {
     // #endif
 }
 
-onMounted(() => {
-    // #ifndef MP
-    if (apis.value) {
-        getMarkdown(apis.value).then((res: any) => {
-            apiContent.value = res;
-        });
-    }
-    // #endif
-});
 watch(
     () => storageKey.value,
     () => {
@@ -931,7 +899,6 @@ defineExpose({
         );
     }
 
-    &_api,
     &_scene,
     &_fap {
         padding: 24rpx;

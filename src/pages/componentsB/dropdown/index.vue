@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Dropdown 下拉菜单" desc="用于展示下拉菜单，支持单选、多选、自定义样式等功能。" :apis="'dropdown'">
+    <demo-page title="Dropdown 下拉菜单" desc="用于展示下拉菜单，支持单选、多选、自定义样式等功能。">
         <template #top>
             <view class="u-m-p-50">
                 <view class="u-demo-area u-flex u-row-center">

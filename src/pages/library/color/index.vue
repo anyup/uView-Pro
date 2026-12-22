@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Color 颜色"
-        desc="用于获取和展示颜色对象，包含主题色、成功、警告、错误等多种预定义颜色。"
-        :apis="'colorjs'"
-    >
+    <demo-page title="Color 颜色" desc="用于获取和展示颜色对象，包含主题色、成功、警告、错误等多种预定义颜色。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

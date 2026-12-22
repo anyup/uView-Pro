@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="CountDown 倒计时" desc="以数字和分隔符的形式展示倒计时，精确到毫秒级别。" :apis="'countDown'">
+    <demo-page title="CountDown 倒计时" desc="以数字和分隔符的形式展示倒计时，精确到毫秒级别。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

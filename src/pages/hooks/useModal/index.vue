@@ -2,7 +2,6 @@
     <demo-page
         title="useModal 示例"
         desc="Modal 函数式调用 hooks，基于事件机制实现。支持应用级和页面级调用，可自定义标题、内容、按钮、回调等。"
-        :apis="'useModal'"
     >
         <u-modal page="agreement">
             <view class="u-p-40" style="line-height: 60rpx">

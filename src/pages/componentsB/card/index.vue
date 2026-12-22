@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Card 卡片" desc="用于展示卡片组件，支持阴影、边框和自定义样式。" :apis="'card'">
+    <demo-page title="Card 卡片" desc="用于展示卡片组件，支持阴影、边框和自定义样式。">
         <template #default>
             <view>
                 <view class="u-card-wrap">

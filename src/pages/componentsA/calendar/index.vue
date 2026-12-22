@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="Calendar 日历 "
-        desc="此组件用于单个选择日期，范围选择日期等，日历被包裹在底部弹起的容器中。"
-        :apis="'calendar'"
-    >
+    <demo-page title="Calendar 日历 " desc="此组件用于单个选择日期，范围选择日期等，日历被包裹在底部弹起的容器中。">
         <view class="u-demo">
             <view class="u-demo-wrap">
                 <view class="u-demo-title">演示效果</view>

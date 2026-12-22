@@ -1,9 +1,5 @@
 <template>
-    <demo-page
-        title="ReadMore 展开更多"
-        desc="用于展示可收缩的长文本内容，支持自定义高度和展开关闭功能。"
-        :apis="'readMore'"
-    >
+    <demo-page title="ReadMore 展开更多" desc="用于展示可收缩的长文本内容，支持自定义高度和展开关闭功能。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">

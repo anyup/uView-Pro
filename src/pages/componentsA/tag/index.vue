@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Tag 标签" desc="该组件一般用于标记和选择" :apis="'tag'">
+    <demo-page title="Tag 标签" desc="该组件一般用于标记和选择">
         <view class="u-demo">
             <view class="u-demo-wrap">
                 <view class="u-demo-title">演示效果</view>

@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="Icon 图标" desc="基于字体的图标集，包含了大多数常见场景的图标。" :apis="'icon'">
+    <demo-page title="Icon 图标" desc="基于字体的图标集，包含了大多数常见场景的图标。">
         <view class="wrap">
             <view class="u-border-left u-border-top inner-wrap">
                 <view

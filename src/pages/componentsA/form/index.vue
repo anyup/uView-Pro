@@ -3,7 +3,6 @@
         title="Form 表单"
         desc="此组件一般用于表单场景，可以配置Input输入框，Select弹出框，进行表单验证等。"
         show-wx-tips
-        :apis="'form'"
     >
         <view class="wrap">
             <u-form :model="model" :rules="rules" ref="uFormRef" :errorType="errorType" :size="size">

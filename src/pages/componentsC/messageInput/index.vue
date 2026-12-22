@@ -1,5 +1,5 @@
 <template>
-    <demo-page title="MessageInput 消息输入" desc="用于快速输入消息，常用于聊天界面。" :apis="'messageInput'">
+    <demo-page title="MessageInput 消息输入" desc="用于快速输入消息，常用于聊天界面。">
         <template #default>
             <view class="u-demo">
                 <view class="u-demo-wrap">
