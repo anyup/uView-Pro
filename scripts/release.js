@@ -10,6 +10,8 @@
  *   node scripts/release.js push                           # 推送上次未推送的发布
  *   node scripts/release.js undo                           # 撤销本地发布（仅未推送时）
  * 在所有平台上都能运行
+ *
+ * 发布时会同步更新日志与版本号到 uView-Pro-Doc 文档仓库（仅写入文件，不提交）
  */
 
 const { execSync, spawn } = require('child_process');
@@ -222,6 +224,88 @@ function execCommand(command, options = {}) {
     }
 }
 
+// 文档仓库路径（该目录在根仓库 .gitignore 中，仅同步文件，不提交）
+const docsRepoDir = path.join(process.cwd(), 'uView-Pro-Doc');
+const docsPackagePath = path.join(docsRepoDir, 'package.json');
+const docsChangelogPath = path.join(docsRepoDir, 'docs', 'zh', 'components', 'changelog.md');
+
+// 转义正则特殊字符
+function escapeRegExp(text) {
+    return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+// 从 CHANGELOG.md 中提取指定版本的段落
+function extractChangelogSection(changelogText, version) {
+    const lines = changelogText.split(/\r?\n/);
+    const headingPattern = new RegExp(`^##\\s+${escapeRegExp(version)}(?:\\s|$)`);
+    const startIndex = lines.findIndex(line => headingPattern.test(line));
+    if (startIndex === -1) return null;
+
+    let endIndex = lines.findIndex((line, index) => index > startIndex && /^##\s+/.test(line));
+    if (endIndex === -1) endIndex = lines.length;
+
+    const section = lines.slice(startIndex, endIndex);
+    while (section.length && !section[section.length - 1].trim()) section.pop();
+    return section;
+}
+
+// 同步更新日志与版本号到文档仓库（只写入文件，不提交）
+function syncDocsRepo(version, date) {
+    if (!fs.existsSync(docsRepoDir)) {
+        console.warn('⚠️  未找到文档仓库 uView-Pro-Doc，跳过同步');
+        return;
+    }
+
+    // 1. 同步版本号
+    if (fs.existsSync(docsPackagePath)) {
+        const docsPackageRaw = fs.readFileSync(docsPackagePath, 'utf8');
+        const docsPackage = JSON.parse(docsPackageRaw);
+        if (docsPackage.version === version) {
+            console.log(`ℹ️  文档仓库版本号已是 ${version}`);
+        } else {
+            docsPackage.version = version;
+            // 保持原有文件结尾风格，避免产生无关的换行差异
+            const trailingNewline = docsPackageRaw.endsWith('\n') ? '\n' : '';
+            fs.writeFileSync(docsPackagePath, JSON.stringify(docsPackage, null, 2) + trailingNewline);
+            console.log(`✅ 文档仓库版本号已更新为: ${version}`);
+        }
+    } else {
+        console.warn('⚠️  未找到文档仓库 package.json，跳过版本号同步');
+    }
+
+    // 2. 同步更新日志
+    const rootChangelogPath = path.join(process.cwd(), 'CHANGELOG.md');
+    if (!fs.existsSync(rootChangelogPath) || !fs.existsSync(docsChangelogPath)) {
+        console.warn('⚠️  未找到 CHANGELOG.md 或文档更新日志，跳过更新日志同步');
+        return;
+    }
+
+    const docsChangelog = fs.readFileSync(docsChangelogPath, 'utf8');
+    const existsPattern = new RegExp(`^##\\s+${escapeRegExp(version)}(?=[\\s（(]|$)`, 'm');
+    if (existsPattern.test(docsChangelog)) {
+        console.log(`ℹ️  文档更新日志已包含 v${version}，跳过`);
+        return;
+    }
+
+    const section = extractChangelogSection(fs.readFileSync(rootChangelogPath, 'utf8'), version);
+    if (!section) {
+        console.warn(`⚠️  未在 CHANGELOG.md 中找到 v${version} 的内容，跳过更新日志同步`);
+        return;
+    }
+
+    // 标题格式转换为文档站风格：## x.y.z（YYYY-MM-DD）
+    section[0] = `## ${version}（${date}）`;
+
+    const eol = docsChangelog.includes('\r\n') ? '\r\n' : '\n';
+    const docsLines = docsChangelog.split(/\r?\n/);
+    const firstVersionIndex = docsLines.findIndex(line => /^##\s+/.test(line));
+    const insertIndex = firstVersionIndex === -1 ? docsLines.length : firstVersionIndex;
+    docsLines.splice(insertIndex, 0, ...section, '');
+
+    fs.writeFileSync(docsChangelogPath, docsLines.join(eol));
+    console.log(`✅ 文档更新日志已插入 v${version}`);
+}
+
 // 检查 git 状态（仅 --strict 模式下启用）
 if (strictMode) {
     console.log('📋 检查Git状态...');
@@ -321,6 +405,10 @@ function continueRelease() {
             console.log('📝 生成 changelog...');
             execCommand('npm run changelog:release');
         }
+
+        // 同步更新日志与版本号到文档仓库（仅写入文件，不提交）
+        console.log('📚 同步更新日志与版本号到文档仓库...');
+        syncDocsRepo(newVersion, currentDate);
 
         // 提交更改
         console.log('💾 提交更改...');

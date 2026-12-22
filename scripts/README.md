@@ -96,9 +96,10 @@ npm run release:major
 3. ✅ 更新根目录 package.json 中的版本号
 4. ✅ 更新 uview-pro 模块 package.json 中的版本号
 5. ✅ 生成 CHANGELOG.md
-6. ✅ 提交所有更改
-7. ✅ 创建 Git 标签
-8. ✅ 推送到远程仓库
+6. ✅ 同步更新日志与版本号到 uView-Pro-Doc 文档仓库（仅写入文件，不提交）
+7. ✅ 提交所有更改
+8. ✅ 创建 Git 标签
+9. ✅ 推送到远程仓库
 
 ## 注意事项
 

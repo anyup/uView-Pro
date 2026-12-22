@@ -57,7 +57,7 @@
         },
         "declaration": {
             "ads": "无",
-            "data": "无",
+            "data": "插件不采集任何数据",
             "permissions": "无"
         },
         "npmurl": "https://www.npmjs.com/package/uview-pro",
