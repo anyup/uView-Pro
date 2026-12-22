@@ -1,3 +1,19 @@
+## 0.6.25（2026-12-22）
+
+### ✨ Features | 新功能
+
+- **u-no-network:** 新增强制显示无网络提示的属性 ([592ec75](https://github.com/anyup/uView-Pro/commit/592ec75bed6b61ad5c2bd3ede039277b98922a91))
+- **no-network:** 新增强制显示开关，支持无需断网即可预览无网络组件效果，同时更新提示文案说明操作方式 ([5f3d233](https://github.com/anyup/uView-Pro/commit/5f3d2337f1ca204a3e4cde137ab5684e244b36ca))
+- **input:** 新增在弹窗组件中使用u-input输入框的示例，包含姓名和密码输入框，以及对应的打开和关闭弹窗的按钮，同时添加了弹窗内容的样式调整。 ([d6947c5](https://github.com/anyup/uView-Pro/commit/d6947c53b0a27a69d9f1167a60c06f29f5a1e737))
+
+### 💄 Styles | 风格
+
+- 调整无网络提示文本的格式 ([8038616](https://github.com/anyup/uView-Pro/commit/8038616ef53426220cc8face1a8a888812ac47ed))
+
+### 👥 Contributors
+
+<a href="https://github.com/anyup"><img src="https://github.com/anyup.png?size=40" width="40" height="40" alt="anyup" title="anyup"/></a> 
+
 ## 0.6.24 (2026-11-06)
 ### ⚠️ BREAKING CHANGES | 破坏性变更
 
