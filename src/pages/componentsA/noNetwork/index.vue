@@ -9,8 +9,10 @@
                 <view class="u-demo-wrap">
                     <view class="u-demo-title">演示效果</view>
                     <view class="u-demo-area">
-                        <text class="no-net-tips">请断开手机的WiFi和移动数据来查看效果</text>
-                        <u-no-network :tips="tips" :image="image" />
+                        <text class="no-net-tips"
+                            >请断开手机 WiFi 和移动数据查看效果，或打开下方「强制显示」开关预览</text
+                        >
+                        <u-no-network :tips="tips" :image="image" :force-show="forceShow" @retry="forceShow = false" />
                     </view>
                 </view>
                 <view class="u-config-wrap">
@@ -22,6 +24,10 @@
                     <view class="u-config-item">
                         <view class="u-item-title">自定义图标</view>
                         <u-subsection :current="1" :list="['是', '否']" @change="imageChange" />
+                    </view>
+                    <view class="u-config-item">
+                        <view class="u-item-title">强制显示（测试效果）</view>
+                        <u-switch v-model="forceShow" />
                     </view>
                 </view>
             </view>
@@ -37,6 +43,8 @@ let img =
 
 const tips = ref('哎呀，网络信号丢失');
 const image = ref<string>(img);
+// 强制显示无网络提示，无需真实断网即可预览效果
+const forceShow = ref(false);
 
 function tipsChange(index: number) {
     tips.value = index === 0 ? '人生得意须尽欢' : '哎呀，网络信号丢失';
