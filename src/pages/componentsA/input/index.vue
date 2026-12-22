@@ -121,6 +121,27 @@
                     </u-input>
                 </view>
             </view>
+            <view class="u-demo-wrap">
+                <view class="u-demo-title">弹窗中加载输入框</view>
+                <view class="u-demo-area">
+                    <u-button type="primary" @click="showPopup = true">打开弹窗</u-button>
+                    <u-popup v-model="showPopup" mode="center" width="600rpx" border-radius="16" :closeable="true">
+                        <view class="popup-content">
+                            <u-input v-model="popupValue" label="姓名" placeholder="请输入姓名" :border="true" />
+                            <u-gap height="20" />
+                            <u-input
+                                v-model="popupPassword"
+                                type="password"
+                                label="密码"
+                                placeholder="请输入密码"
+                                :border="true"
+                            />
+                            <u-gap height="20" />
+                            <u-button type="primary" @click="showPopup = false">确认</u-button>
+                        </view>
+                    </u-popup>
+                </view>
+            </view>
             <view class="u-config-wrap">
                 <view class="u-config-title u-border-bottom">参数配置</view>
                 <view class="u-config-item">
@@ -221,6 +242,11 @@ function getCode() {
     });
 }
 
+// 弹窗中加载输入框示例
+const showPopup = ref(false);
+const popupValue = ref('');
+const popupPassword = ref('');
+
 // 禁用与只读示例
 const disabledValue = ref('禁用状态的值');
 const readonlyValue = ref('只读状态的值');
@@ -278,3 +304,9 @@ function readonlyChange(index: number) {
     readonly.value = index === 0;
 }
 </script>
+
+<style lang="scss" scoped>
+.popup-content {
+    padding: 80rpx 30rpx 30rpx;
+}
+</style>
