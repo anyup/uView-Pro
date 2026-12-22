@@ -1,5 +1,5 @@
 <template>
-    <view class="u-no-network" v-if="!isConnected" :style="{ 'z-index': uZIndex }" @touchmove.stop.prevent="() => {}">
+    <view class="u-no-network" v-if="visible" :style="{ 'z-index': uZIndex }" @touchmove.stop.prevent="() => {}">
         <view class="u-inner">
             <image class="u-error-icon" :src="image" mode="widthFix"></image>
             <view class="u-tips">
@@ -47,6 +47,7 @@ import { NoNetworkProps } from './types';
  * @property {String} tips 没有网络时的提示语（默认哎呀，网络信号丢失）
  * @property {String | Number} zIndex 组件的z-index值（默认1080）
  * @property {String} image 无网络的图片提示，可用的src地址或base64图片
+ * @property {Boolean} forceShow 强制显示无网络提示，无需真实断网，适用于演示或已知断网场景
  * @event {Function} retry 用户点击页面的"重试"按钮时触发
  * @example <u-no-network></u-no-network>
  */
@@ -68,6 +69,11 @@ const isIOS = ref(false); // 是否iOS平台
 const uZIndex = computed(() => {
     return props.zIndex ? props.zIndex : $u.zIndex.noNetwork;
 });
+
+/**
+ * 是否显示无网络提示，forceShow 为 true 时无视真实网络状态强制显示
+ */
+const visible = computed(() => props.forceShow || !isConnected.value);
 
 /**
  * 组件挂载时初始化网络监听

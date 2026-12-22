@@ -20,6 +20,11 @@ export const NoNetworkProps = {
     image: {
         type: String,
         default: ''
+    },
+    /** 强制显示无网络提示，无需真实断网，适用于演示或已知断网场景 */
+    forceShow: {
+        type: Boolean,
+        default: false
     }
 };
 
