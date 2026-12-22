@@ -9,9 +9,9 @@
                 <view class="u-demo-wrap">
                     <view class="u-demo-title">演示效果</view>
                     <view class="u-demo-area">
-                        <text class="no-net-tips"
-                            >请断开手机 WiFi 和移动数据查看效果，或打开下方「强制显示」开关预览</text
-                        >
+                        <text class="no-net-tips">
+                            请断开手机 WiFi 和移动数据查看效果，或打开下方「强制显示」开关预览
+                        </text>
                         <u-no-network :tips="tips" :image="image" :force-show="forceShow" @retry="forceShow = false" />
                     </view>
                 </view>
