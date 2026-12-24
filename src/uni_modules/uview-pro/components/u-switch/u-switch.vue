@@ -41,6 +41,7 @@ import uLoading from '../u-loading/u-loading.vue';
  * switch 开关选择器
  * @description 选择开关一般用于只有两个选择，且只能选其一的场景。
  * @tutorial https://uviewpro.cn/zh/components/switch.html
+ * @property {Boolean | Number | String} v-model 双向绑定的数值 @since 0.4.4
  * @property {Boolean} loading 是否处于加载中（默认false）
  * @property {Boolean} disabled 是否禁用（默认false）
  * @property {String|Number} size 开关尺寸，单位rpx（默认50）

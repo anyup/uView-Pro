@@ -33,8 +33,6 @@ import { $u } from '../..';
  * @property {String | Number} font-size 单元格字体大小，单位rpx（默认28）
  * @property {String} color 单元格字体颜色（默认var(--u-content-color)）
  * @property {Object} th-style th单元格的样式，对象形式(将th所需参数放在table组件，是为了避免每一个th组件要写一遍）
- * @event {Function} click 点击组件时触发
- * @event {Function} close 点击关闭按钮时触发
  * @example <u-table></u-table>
  */
 

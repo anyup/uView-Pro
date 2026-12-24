@@ -43,12 +43,13 @@ import uIcon from '../u-icon/u-icon.vue';
  * @tutorial https://uviewpro.cn/zh/components/checkbox.html
  * @property {String Number} icon-size 图标大小，单位rpx（默认20）
  * @property {String Number} label-size label字体大小，单位rpx（默认28）
- * @property {String Number} name checkbox组件的标示符
+ * @property {String Number} name checkbox组件的标示符 @deprecated 0.6.x 同 value，请改用 value
+ * @property {String Number} value checkbox组件的标示符 @since 0.5.2
  * @property {String} shape 形状，见官网说明（默认circle）
  * @property {Boolean} disabled 是否禁用
  * @property {Boolean} label-disabled 是否禁止点击文本操作checkbox
  * @property {String} active-color 选中时的颜色，如设置CheckboxGroup的active-color将失效
- * @event {Function} change 某个checkbox状态发生变化时触发，回调为一个对象
+ * @event {Function} change 某个checkbox状态发生变化时触发，回调为boolean类型数值 @since 0.5.2
  * @example <u-checkbox v-model="checked" :disabled="false">天涯</u-checkbox>
  */
 

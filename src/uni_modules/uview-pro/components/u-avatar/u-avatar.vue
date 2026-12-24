@@ -53,8 +53,8 @@ const base64Avatar =
  * @property {String} level-icon 等级图标（默认level）
  * @property {String} sex-bg-color 性别图标背景颜色
  * @property {String} level-bg-color 等级图标背景颜色
- * @property {String} show-sex 是否显示性别图标（默认false）
- * @property {String} show-level 是否显示等级图标（默认false）
+ * @property {Boolean} show-sex 是否显示性别图标（默认false）
+ * @property {Boolean} show-level 是否显示等级图标（默认false）
  * @property {String} img-mode 头像图片的裁剪类型，与uni的image组件的mode参数一致，如效果达不到需求，可尝试传widthFix值（默认aspectFill）
  * @property {String} index 用户传递的标识符值，如果是列表循环，可穿v-for的index值
  * @event {Function} click 头像被点击

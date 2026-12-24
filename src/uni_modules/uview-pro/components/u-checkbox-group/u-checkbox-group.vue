@@ -26,7 +26,7 @@ import { CheckboxGroupProps } from './types';
  * checkboxGroup 开关选择器父组件Group
  * @description 复选框组件一般用于需要多个选择的场景，该组件功能完整，使用方便
  * @tutorial https://uviewpro.cn/zh/components/checkbox.html
- * @property {Array} modelValue 绑定值，选中的复选框name组成的数组（支持v-model双向绑定）
+ * @property {Array} modelValue 绑定值，选中的复选框name组成的数组（支持v-model双向绑定） @since 0.5.2
  * @property {String Number} max 最多能选中多少个checkbox（默认999）
  * @property {String Number} size 组件整体的大小，单位rpx（默认40）
  * @property {Boolean} disabled 是否禁用所有checkbox（默认false）
@@ -36,7 +36,7 @@ import { CheckboxGroupProps } from './types';
  * @property {String} shape 外观形状，shape-方形，circle-圆形(默认circle)
  * @property {Boolean} wrap 是否每个checkbox都换行（默认false）
  * @property {String} active-color 选中时的颜色，应用到所有子Checkbox组件（默认主题色primary）
- * @event {Function} change 任一个checkbox状态发生变化时触发，回调为选中的name数组
+ * @event {Function} change 任一个checkbox状态发生变化时触发，回调为选中的name数组 @since 0.5.2
  * @example <u-checkbox-group v-model="selectedValues">
  *              <u-checkbox name="apple">苹果</u-checkbox>
  *              <u-checkbox name="banana">香蕉</u-checkbox>

@@ -75,6 +75,7 @@ import uIcon from '../u-icon/u-icon.vue';
 
 /**
  * u-column-notice 通告栏
+ * @description 通告栏组件，用于循环展示多条公告消息，支持纵向/横向滚动与多种主题
  * @property {Array} list 显示的内容，数组
  * @property {String} type 显示的主题，success|error|primary|info|warning
  * @property {Boolean} volumeIcon 是否显示左侧的音量图标
@@ -94,6 +95,10 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {String} playState 播放状态，play-播放，paused-暂停
  * @property {Boolean} disableTouch 是否禁止用手滑动切换
  * @property {String|Number} padding 通知的边距
+ * @event {Function} click 点击某条消息时触发
+ * @event {Function} close 点击关闭按钮时触发
+ * @event {Function} getMore 点击更多按钮时触发
+ * @event {Function} end 滚动到最后一条消息时触发
  */
 
 const props = defineProps(ColumnNoticeProps);

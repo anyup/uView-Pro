@@ -65,6 +65,7 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {Boolean} show 标签显示与否（默认true）
  * @event {Function} click 点击标签触发
  * @event {Function} close closeable为true时，点击标签关闭按钮触发
+ * @slot default 同 text prop @since 0.4.4
  * @example <u-tag text="雪月夜" type="success" />
  */
 

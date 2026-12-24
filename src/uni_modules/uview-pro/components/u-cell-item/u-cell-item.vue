@@ -75,10 +75,10 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {Boolean} border-top 是否显示cell的上边框（默认false）
  * @property {Boolean} center 是否使内容垂直居中（默认false）
  * @property {String} hover-class 是否开启点击反馈，none为无效果（默认true）
- * // @property {Boolean} border-gap border-bottom为true时，Cell列表中间的条目的下边框是否与左边有一个间隔（默认true）
+ * @property {Boolean} border-gap border-bottom为true时，Cell列表中间的条目的下边框是否与左边有一个间隔（默认true） @since 0.4.0 @deprecated 0.5.0 请改用 borderBottom
  * @property {Boolean} arrow 是否显示右侧箭头（默认true）
- * @property {Boolean} required 箭头方向，可选值（默认right）
- * @property {Boolean} arrow-direction 是否显示左边表示必填的星号（默认false）
+ * @property {Boolean} required 是否显示左边表示必填的星号（默认false）
+ * @property {String} arrow-direction 右侧箭头方向，可选值：right|up|down（默认right）
  * @property {Object} title-style 标题样式，对象形式
  * @property {Object} value-style 右侧内容样式，对象形式
  * @property {Object} label-style 标题下方描述信息的样式，对象形式

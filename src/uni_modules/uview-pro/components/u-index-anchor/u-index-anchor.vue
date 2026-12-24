@@ -41,7 +41,6 @@ import { $u, useChildren } from '../..';
  * @property {Boolean} use-slot 是否使用自定义内容的插槽（默认false）
  * @property {String|Number} index 索引字符，如果定义了use-slot，此参数自动失效
  * @property {Object} customStyle 自定义样式，对象形式，如"{color: 'red'}"
- * @event {Function} default 锚点位置显示内容，默认为索引字符
  * @example <u-index-anchor :index="item" />
  */
 

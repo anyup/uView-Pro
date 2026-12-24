@@ -32,7 +32,7 @@ import { computed } from 'vue';
  * @tutorial https://uviewpro.cn/zh/components/grid.html
  * @property {String|Number} col 宫格的列数（默认3）
  * @property {Boolean} border 是否显示宫格的边框（默认true）
- * @property {Boolean} hover-class 点击宫格的时候，是否显示按下的灰色背景（默认false）
+ * @property {String} hover-class 点击宫格时按下的样式类，none为无效果（默认u-hover-class）
  * @event {Function} click 点击宫格触发
  * @example <u-grid :col="3" @click="click"></u-grid>
  */

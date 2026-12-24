@@ -63,7 +63,7 @@ import { IconProps } from './types';
  * @property {String | Number} margin-top label在下方时与图标的距离，单位rpx（默认6）
  * @property {String | Number} margin-bottom label在上方时与图标的距离，单位rpx（默认6）
  * @property {String | Number} margin-right label在左侧时与图标的距离，单位rpx（默认6）
- * @property {String | Number} space label与图标的距离，单位rpx，权重高于 margin
+ * @property {String | Number} space label与图标的距离，单位rpx，权重高于 margin @since 0.0.4
  * @property {String} index 一个用于区分多个图标的值，点击图标时通过click事件传出
  * @property {String} hover-class 图标按下去的样式类，用法同uni的view组件的hover-class参数，详情见官网
  * @property {String} width 显示图片小图标时的宽度

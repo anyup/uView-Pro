@@ -104,11 +104,11 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {String | Number} border-radius 菜单展开内容下方的圆角值，单位任意（默认0）
  * @property {Boolean} border-bottom 标题菜单是否显示下边框（默认false）
  * @property {String | Number} title-size 标题的字体大小，单位任意，数值默认为rpx单位（默认28）
- * @property {Boolean} fixed 是否使用fixed定位固定在顶部，自动适配状态栏和导航栏高度（默认false）
- * @property {String | Number} offset-top fixed定位时，在自动计算的偏移量基础上的额外顶部偏移量，单位px（默认0）
- * @property {String | Number} navbar-height fixed定位时，状态栏+导航栏的总高度(px)。不设置则自动获取，设置任意数值(包括0)则使用指定值
- * @property {Boolean} immersive 沉浸式模式，仅在fixed下生效，开启后不生成占位区域（默认false）
- * @property {String | Number} z-index fixed定位时的z-index值（默认985）
+ * @property {Boolean} fixed 是否使用fixed定位固定在顶部，自动适配状态栏和导航栏高度（默认false） @since 0.6.3
+ * @property {String | Number} offset-top fixed定位时，在自动计算的偏移量基础上的额外顶部偏移量，单位px（默认0） @since 0.6.3
+ * @property {String | Number} navbar-height fixed定位时，状态栏+导航栏的总高度(px)。不设置则自动获取，设置任意数值(包括0)则使用指定值 @since 0.6.3
+ * @property {Boolean} immersive 沉浸式模式，仅在fixed下生效，开启后不生成占位区域（默认false） @since 0.6.3
+ * @property {String | Number} z-index fixed定位时的z-index值（默认985） @since 0.6.3
  * @event {Function} open 下拉菜单被打开时触发
  * @event {Function} close 下拉菜单被关闭时触发
  * @example <u-dropdown :fixed="true"></u-dropdown>

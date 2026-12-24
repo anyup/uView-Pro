@@ -242,7 +242,7 @@ import uPopup from '../u-popup/u-popup.vue';
  * @property {String Number} min-year 可切换的最小年份(默认1950)
  * @property {String Number} min-date 最小可选日期(默认1950-01-01)
  * @property {String Number} max-date 最大可选日期(默认当前日期)
- * @property {String Number} 弹窗顶部左右两边的圆角值，单位rpx(默认20)
+ * @property {String Number} border-radius 弹窗顶部左右两边的圆角值，单位rpx(默认20)
  * @property {Boolean} mask-close-able 是否允许通过点击遮罩关闭日历(默认true)
  * @property {String} month-arrow-color 月份切换按钮箭头颜色(默认var(--u-content-color))
  * @property {String} year-arrow-color 年份切换按钮箭头颜色(默认var(--u-tips-color))

@@ -92,7 +92,7 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {Object} icon-style 图标的样式，对象形式
  * @property {Object} title-style 标题的样式，对象形式
  * @property {Object} desc-style 描述的样式，对象形式
- * @property {String} close-able 用文字替代关闭图标，close-able为true时有效
+ * @property {Boolean} close-able 用文字替代关闭图标，close-able为true时有效
  * @property {Boolean} show-icon 是否显示左边的辅助图标
  * @property {Boolean} show 显示或隐藏组件
  * @event {Function} click 点击组件时触发

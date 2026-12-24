@@ -43,7 +43,8 @@ import uIcon from '../u-icon/u-icon.vue';
  * @tutorial https://uviewpro.cn/zh/components/radio.html
  * @property {String|Number} icon-size 图标大小，单位rpx（默认24）
  * @property {String|Number} label-size label字体大小，单位rpx（默认28）
- * @property {String|Number} name radio组件的标示符
+ * @property {String|Number} value radio组件的标示符 @since 0.5.2
+ * @property {String|Number} name radio组件的标示符 @deprecated 0.6.x 同 value，请改用 value
  * @property {String} shape 形状，见上方说明（默认circle）
  * @property {Boolean} disabled 是否禁用（默认false）
  * @property {Boolean} label-disabled 点击文本是否可以操作radio（默认true）

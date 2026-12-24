@@ -187,8 +187,8 @@ import uPopup from '../u-popup/u-popup.vue';
  * @property {String} default-time 默认选中的时间，mode=time时有效
  * @property {String} confirm-text 确认按钮的文字
  * @property {String} cancel-text 取消按钮的文字
- * @property {String} default-region 默认选中的地区，中文形式，mode=region时有效
- * @property {String} default-code 默认选中的地区，编号形式，mode=region时有效
+ * @property {Array} default-region 默认选中的地区，中文形式，mode=region时有效
+ * @property {Array} area-code 默认选中的地区，编号形式，mode=region时有效
  * @property {Boolean} mask-close-able 是否允许通过点击遮罩关闭Picker（默认true）
  * @property {String Number} z-index 弹出时的z-index值（默认1075）
  * @property {Array} default-selector 数组形式，其中每一项表示选择了range对应项中的第几个

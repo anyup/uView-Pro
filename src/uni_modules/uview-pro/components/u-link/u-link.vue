@@ -46,9 +46,10 @@ import { computed } from 'vue';
  * @property {String} href 跳转的链接，要带上http(s)
  * @property {String} line-color 下划线颜色，默认同color参数颜色
  * @property {String} mp-tips 各个小程序平台把链接复制到粘贴板后的提示语（默认“链接已复制，请在浏览器打开”）
- * @event {String} click default-click为false时点击触发，回传href
- * @event {Object} copy-success 小程序平台链接复制成功（如用户关闭剪贴板权限则不会触发），回传setClipboardData的success结果
- * @event {Object} copy-fail 小程序平台链接复制失败（如用户关闭剪贴板权限），回传setClipboardData的fail错误信息
+ * @property {Boolean} default-click 是否有默认点击事件，不同平台有不同表现形式，如上介绍 @since 0.3.16
+ * @event {String} click default-click为false时点击触发，回传href @since 0.3.16
+ * @event {Object} copy-success 小程序平台链接复制成功（如用户关闭剪贴板权限则不会触发），回传setClipboardData的success结果 @since 0.6.23
+ * @event {Object} copy-fail 小程序平台链接复制失败（如用户关闭剪贴板权限），回传setClipboardData的fail错误信息 @since 0.6.23
  * @example <u-link href="https://uviewpro.cn">蜀道难，难于上青天</u-link>
  */
 const props = defineProps(LinkProps);

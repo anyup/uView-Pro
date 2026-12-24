@@ -76,9 +76,9 @@ import { SliderProps } from './types';
 /**
  * slider 滑块选择器
  * @tutorial https://uviewpro.cn/zh/components/slider.html
- * @property {Number | String} value 滑块当前值，位于[start, end]范围内（默认0）
- * @property {Number | String} start 整体范围起点值（默认0）
- * @property {Number | String} end 整体范围终点值（默认100）
+ * @property {Number | String} v-model 滑块当前值，位于[start, end]范围内（默认0）
+ * @property {Number | String} start 整体范围起点值（默认0） @since 0.4.6
+ * @property {Number | String} end 整体范围终点值（默认100） @since 0.4.6
  * @property {Number | String} min 有效拖动最小值，需在[start, end]中（默认0）
  * @property {Number | String} max 有效拖动最大值，需在[start, end]中（默认100）
  * @property {Number | String} step 步长（默认1）
@@ -89,10 +89,10 @@ import { SliderProps } from './types';
  * @property {String} blockColor 滑块颜色（默认var(--u-bg-white)）
  * @property {Object} blockStyle 给滑块自定义样式，对象形式
  * @property {Boolean} disabled 是否禁用滑块(默认为false)
- * @property {Boolean} showValue 是否在滑块上方/下方显示当前数值
- * @property {String} valuePosition 当前数值显示位置，top-上方，bottom-下方（默认top）
- * @property {Boolean} showEdgeValue 是否在起始和结束位置显示数值
- * @property {String} edgeValuePosition 起始和结束数值显示位置，top-上方，bottom-下方（默认top）
+ * @property {Boolean} showValue 是否在滑块上方/下方显示当前数值 @since 0.4.6
+ * @property {String} valuePosition 当前数值显示位置，top-上方，bottom-下方（默认top） @since 0.4.6
+ * @property {Boolean} showEdgeValue 是否在起始和结束位置显示数值 @since 0.4.6
+ * @property {String} edgeValuePosition 起始和结束数值显示位置，top-上方，bottom-下方（默认top） @since 0.4.6
  * @event start 滑动触发
  * @event moving 正在滑动中
  * @event end 滑动结束

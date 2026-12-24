@@ -47,7 +47,7 @@ import { NoNetworkProps } from './types';
  * @property {String} tips 没有网络时的提示语（默认哎呀，网络信号丢失）
  * @property {String | Number} zIndex 组件的z-index值（默认1080）
  * @property {String} image 无网络的图片提示，可用的src地址或base64图片
- * @property {Boolean} forceShow 强制显示无网络提示，无需真实断网，适用于演示或已知断网场景
+ * @property {Boolean} forceShow 强制显示无网络提示，无需真实断网，适用于演示或已知断网场景 @since 0.6.25
  * @event {Function} retry 用户点击页面的"重试"按钮时触发
  * @example <u-no-network></u-no-network>
  */

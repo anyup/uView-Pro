@@ -110,7 +110,7 @@ import uIcon from '../u-icon/u-icon.vue';
 /**
  * u-tabbar 底部导航栏
  * @property {Boolean} show 显示与否
- * @property {String|Number} value 通过v-model绑定current值
+ * @property {String|Number} v-model 通过v-model绑定current值
  * @property {String} bgColor 整个tabbar的背景颜色
  * @property {String|Number} height tabbar的高度，默认50px，单位任意，如果为数值，则为rpx单位
  * @property {String|Number} iconSize 非凸起图标的大小，单位任意，数值默认rpx
@@ -123,6 +123,7 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {Boolean} borderTop 是否显示顶部的横线
  * @property {Boolean} hideTabBar 是否隐藏原生tabbar
  * @property {String|Number} gap icon和text的间距，单位任意，数值默认rpx
+ * @property {String|Number} textSize 文字的大小，单位任意，数值则为rpx单位 @since 0.4.10
  */
 
 const props = defineProps(TabbarProps);

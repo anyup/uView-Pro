@@ -101,12 +101,13 @@ import uPopup from '../u-popup/u-popup.vue';
  * @property {String} confirm-color 确认按钮的颜色(默认主题色primary)
  * @property {String} confirm-text 确认按钮的文字
  * @property {String} cancel-text 取消按钮的文字
- * @property {String} default-value 提供的默认选中的下标，见官网说明
+ * @property {Array} default-value 提供的默认选中的下标，见官网说明
  * @property {Boolean} mask-close-able 是否允许通过点击遮罩关闭Picker(默认true)
  * @property {String Number} z-index 弹出时的z-index值(默认10075)
  * @property {String} value-name 自定义list数据的value属性名 1.3.6
  * @property {String} label-name 自定义list数据的label属性名 1.3.6
  * @property {String} child-name 自定义list数据的children属性名，只对多列联动模式有效 1.3.7
+ * @property {Boolean} preserve-selection 是否保留用户上次确认的选择（true：优先使用已保存的选择；false：优先使用外部传入的 defaultValue） @since 0.3.6
  * @event {Function} confirm 点击确定按钮，返回当前选择的值
  * @example <u-select v-model="show" :list="list"></u-select>
  */

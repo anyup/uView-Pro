@@ -69,6 +69,7 @@ import uIcon from '../u-icon/u-icon.vue';
 
 /**
  * u-row-notice 水平滚动通告栏
+ * @description 水平滚动通告栏组件，用于循环展示单条公告消息，支持多种主题
  * @property {Array} list 显示的内容，数组
  * @property {String} type 显示的主题，success|error|primary|info|warning|none
  * @property {Boolean} volumeIcon 是否显示左侧的音量图标
@@ -83,6 +84,9 @@ import uIcon from '../u-icon/u-icon.vue';
  * @property {String|Number} speed 水平滚动时的滚动速度，即每秒滚动多少rpx
  * @property {String} playState 播放状态，play-播放，paused-暂停
  * @property {String|Number} padding 通知的边距
+ * @event {Function} click 点击通知内容时触发
+ * @event {Function} close 点击关闭按钮时触发
+ * @event {Function} getMore 点击更多按钮时触发
  */
 
 const props = defineProps(RowNoticeProps);

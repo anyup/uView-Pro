@@ -27,6 +27,7 @@ import { $u } from '../../';
 
 /**
  * StatusBar 状态栏
+ * @description 状态栏占位组件，自动适配设备状态栏高度，支持自定义背景色与样式
  * @property {String | Object} customStyle 自定义样式
  * @property {String} background 背景颜色
  * @example <u-status-bar></u-status-bar>
